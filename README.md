@@ -2,9 +2,9 @@
 
 # Software Developer
 
-`AI & Machine Learning` | `Data Engineering`
+`Full-Stack Development` | `AI & Machine Learning` | `Software Testing`
 
-*Designing intelligent systems that scale and solve real-world problems.*
+*Building practical software with AI, automation and thoughtful engineering.*
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-6366F1?style=for-the-badge)](https://adithya17-star.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adithya-kakarla-1902a6328/)
@@ -14,10 +14,10 @@
 
 ## 💡 About Me
 
-- 🎓 Computer Science Graduate
-- 🤖 Focused on AI, Machine Learning & Data Engineering
-- 📊 Building intelligent, data-driven applications
-- ☁️ Interested in scalable backend & cloud systems
+- 🎓 Computer Science and Engineering Graduate
+- 💻 Building full-stack applications and AI-powered tools
+- 🧪 Hands-on experience in software testing, debugging and automation
+- ☁️ Exploring cloud technologies, DevOps and backend systems
 
 ## 🚀 Projects
 
